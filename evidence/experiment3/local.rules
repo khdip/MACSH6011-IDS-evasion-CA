@@ -1,0 +1,1 @@
+alert http 192.168.10.0/24 any -> 192.168.20.10 80 (msg:"LAB HTTP Request Detected"; flow:established,to_server; http.method; content:"GET"; sid:1000001; rev:1;)
